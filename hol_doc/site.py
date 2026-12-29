@@ -61,7 +61,7 @@ class Project:
     # published manual's).
     reference_manual: str | None = None
     # Files bigger than this are highlighted without cross-references.
-    max_xref_bytes: int = 2_000_000
+    max_xref_bytes: int = 4_000_000
     # Directories of the workspace not to render (relative paths).
     exclude: list[str] = field(default_factory=list)
 
@@ -115,7 +115,7 @@ def settings_of(project: Project) -> Settings:
 _service: HolLanguageService | None = None
 _renderer: PageRenderer | None = None
 _out: str = ""
-_max_xref_bytes = 2_000_000
+_max_xref_bytes = 4_000_000
 
 
 def _render_one(path: str) -> FileResult | None:

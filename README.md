@@ -79,7 +79,7 @@ A TOML file per project. For example, Flyspeck's `flyspeck.toml` and
 - `reference_manual`: the reference manual's `entries.js`, as a URL or a
   local file. Default: the published one. Without network access, give a
   local copy; if it cannot be read, tooltips are built without the manual.
-- `max_xref_bytes`: files bigger than this (default 2 MB) are highlighted
+- `max_xref_bytes`: files bigger than this (default 4 MB) are highlighted
   without cross-references, for generated data files.
 - `exclude`: workspace directories not to render.
 - `extra_dependencies`: a JSON file of loads the sources do not write,
